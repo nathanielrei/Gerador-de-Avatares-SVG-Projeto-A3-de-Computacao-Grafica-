@@ -31,7 +31,7 @@ Cada item é selecionado com base em um hash ligado ao texto de entrada, garanti
 Clone ou faça o download deste repositório. Acesse a pasta, instale as dependências e execute-o com `npm run dev`  
 
 ```bash
-git clone https://github.com/mmamorim/svguid.git
+git clone https://github.com/nathanielrei/Gerador-de-Avatares-SVG-Projeto-A3-de-Computacao-Grafica-.git
 cd svguid
 npm install
 npm run dev
